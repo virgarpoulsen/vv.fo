@@ -1,8 +1,8 @@
 <!doctype html><html lang="fo"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Vit byggja Føroyar í 3D · Next Stop: Faroe Islands</title>
 <link rel="canonical" href="https://vv.fo/nextstop/">
-<meta name="description" content="Vit byggja Føroyar í 3D. Sí filmin og les um spælið Next Stop: Faroe Islands og komandi hópfíggingina.">
+<meta name="description" content="Vit byggja Føroyar í 3D. Sí báðar filmarnar og les um spælið Next Stop: Faroe Islands og komandi hópfíggingina.">
 <meta property="og:title" content="Vit byggja Føroyar í 3D · Next Stop: Faroe Islands">
-<meta property="og:description" content="Eitt heilt land. 18 oyggjar. Óteljandi upplivingar. Sí filmin og les um spælið.">
+<meta property="og:description" content="Eitt heilt land. 18 oyggjar. Óteljandi upplivingar. Sí báðar filmarnar og les um spælið.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://vv.fo/nextstop/">
 <meta property="og:image" content="https://vv.fo/nextstop/myndir/framsida.jpg">
@@ -76,6 +76,15 @@ details p{max-width:74ch}
 .final p{max-width:630px;margin:18px auto 32px}
 footer{background:var(--deep);color:var(--paper)}
 footer .wrap{font-size:14px;flex-wrap:wrap}
+.films{display:flex;flex-wrap:wrap;gap:12px}
+.final .films{justify-content:center}
+.hero .row{flex-wrap:wrap}
+.films button[data-film="0"]{background:#0d303aea;color:var(--paper);box-shadow:inset 0 0 0 1px #fff9}
+.films button[data-film="0"]:hover{background:#24515c}
+.films button[data-film="0"] span{border-color:#fff6}
+.final .films span{display:none}
+dialog video[hidden]{display:none}
+@media(max-width:640px){.films{display:grid;width:min(100%,320px)}.films button span{margin-left:auto}.films button{white-space:nowrap}.final .films{margin:auto;justify-content:stretch}}
 dialog{background:#071e25;color:white;padding:0;border:0;width:min(94vw,1330px);max-height:96dvh;border-radius:9px}
 dialog::backdrop{background:#031217d9}
 dialog video{width:100%;max-height:77vh}
@@ -108,7 +117,7 @@ dialog button{padding:7px 17px;font-size:14px}
 <div class="eyebrow">Hópfígging · Føroyskt telduspæl</div>
 <h1>Vit byggja<br>Føroyar í 3D</h1>
 <p>Eitt heilt land. 18 oyggjar. Óteljandi upplivingar.</p>
-<div class="row"><button type="button" data-film><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 1v18l16-9" fill="currentColor"/></svg>Spæl filmin <span>1:00</span></button><div><strong>120.000 kr.</strong><small>Fíggingarmál</small></div></div></div>
+<div class="row"><div class="films"><button type="button" data-film="0" aria-haspopup="dialog" aria-label="Spæl Føroyar í 3D"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 1v18l16-9" fill="currentColor"/></svg>Føroyar í 3D <span>1:00</span></button><button type="button" data-film="1" aria-haspopup="dialog" aria-label="Spæl Úr Havn vestur í Vágar"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 1v18l16-9" fill="currentColor"/></svg>Úr Havn vestur í Vágar <span>1:00</span></button></div><div><strong>120.000 kr.</strong><small>Fíggingarmál</small></div></div></div>
 <span class="place">Klaksvík, Borðoy &nbsp; / &nbsp; Úr spælinum í menning</span>
 </div>
 <section id="spaelid" class="wrap"><div class="intro"><h2>Hvagar hevði tú farið fyrst?</h2><p>Hvat er tað fyrsta, tú leitar eftir, tá tú sært eina mynd av heimbygdini? Er tað húsið, tú vaks upp í? Skúlin? Ella báturin hjá abba?</p>
@@ -116,9 +125,9 @@ dialog button{padding:7px 17px;font-size:14px}
 <section class="wrap strip split flip"><figure><a href="/nextstop/myndir/tinganes.jpg"><img loading="lazy" src="/nextstop/myndir/tinganes.jpg" alt="Reyð timburhús við flagtekjum úti á Tinganesi."></a><figcaption>Tinganes · Tórshavn</figcaption></figure><div><div class="eyebrow">Hugsjónin</div><h2>Vís mær, hvar tú eigur heima</h2><p>Eg kalli spælið Next Stop: Faroe Islands. Hugskotið er einfalt. Tú skalt kunna ferðast kring allar Føroyar í 3D og velja, hvar tú steðgar á.</p>
 <p>Kanska hevði tú byrjað millum reyðu húsini á Tinganesi. Kanska hevði tú koyrt gjøgnum Eysturoyartunnilin og hildið leiðina fram norður til Klaksvíkar. Og kanska hevði tú bara gingið tann sama stutta túrin, sum tú plagdi at ganga heim úr skúla.</p>
 <p>Spælið verður á føroyskum og enskum. Eg vil, at føroyingar heima og úti skulu kenna seg aftur. Og eg vil geva fólki úti í heimi møguleika at læra Føroyar at kenna, áðrenn tey koma higar.</p></div></section>
-<section class="wrap strip split"><div><div class="eyebrow">Úr royndarútgávuni</div><h2>Hvussu langt er komið?</h2><p>Alt, tú sært í filminum, er tikið upp í spælinum. Lendið á øllum 18 oyggjunum er við. Tú kanst longu ganga, koyra og flúgva. Summastaðni sært tú einstøk hús, tún og gøtur. Aðrastaðni er lendið enn grovt teknað.</p>
+<section class="wrap strip split"><div><div class="eyebrow">Úr royndarútgávuni</div><h2>Hvussu langt er komið?</h2><p>Alt, tú sært í filmunum, er tikið upp í spælinum. Lendið á øllum 18 oyggjunum er við. Tú kanst longu ganga, koyra og flúgva. Summastaðni sært tú einstøk hús, tún og gøtur. Aðrastaðni er lendið enn grovt teknað.</p>
 <p>Ein av túrunum, sum ber til at fylgja í royndarútgávuni, er morguntúrurin hjá leið 450 úr Havn út á Toftir. Í spælinum letur bussurin hurðarnar upp á Toftakaj klokkan átta.</p>
-<p>Málið er, at tú við tíðini skalt kunna taka buss og ferju eftir veruligu ferðaætlanunum kring alt landið. Enn er bara ein partur av hesum gjørdur.</p><a href="/nextstop/filmur/Handrit.txt">Les handritið til filmin</a></div><div class="stack"><figure><a href="/nextstop/myndir/eysturoyartunnilin.jpg"><img loading="lazy" src="/nextstop/myndir/eysturoyartunnilin.jpg" alt="Blátt ljós og dansandi fólk rundan um rundkoyringina í Eysturoyartunlinum."></a><figcaption>Rundkoyringin í Eysturoyartunlinum</figcaption></figure><figure><a href="/nextstop/myndir/toftakai.jpg"><img loading="lazy" src="/nextstop/myndir/toftakai.jpg" alt="Bussurin við steðgiplássið á Toftakaj."></a><figcaption>Leið 450 · Toftakaj kl. 08.00 í spælinum</figcaption></figure></div></section>
+<p>Málið er, at tú við tíðini skalt kunna taka buss og ferju eftir veruligu ferðaætlanunum kring alt landið. Enn er bara ein partur av hesum gjørdur.</p><a href="/nextstop/filmur/Handrit.txt">Handrit til Føroyar í 3D</a><br><a href="/nextstop/filmur/Ur-Havn-vestur-i-Vagar.txt">Handrit til Úr Havn vestur í Vágar</a></div><div class="stack"><figure><a href="/nextstop/myndir/eysturoyartunnilin.jpg"><img loading="lazy" src="/nextstop/myndir/eysturoyartunnilin.jpg" alt="Blátt ljós og dansandi fólk rundan um rundkoyringina í Eysturoyartunlinum."></a><figcaption>Rundkoyringin í Eysturoyartunlinum</figcaption></figure><figure><a href="/nextstop/myndir/toftakai.jpg"><img loading="lazy" src="/nextstop/myndir/toftakai.jpg" alt="Bussurin við steðgiplássið á Toftakaj."></a><figcaption>Leið 450 · Toftakaj kl. 08.00 í spælinum</figcaption></figure></div></section>
 <section class="dark"><div class="wrap split"><div><div class="eyebrow">Fíggingarmál</div><div class="num">120.000 kr.</div><div class="rule"></div><figure><a href="/nextstop/myndir/christianskirkjan.jpg"><img loading="lazy" src="/nextstop/myndir/christianskirkjan.jpg" alt="Gøtan niðan móti Christianskirkjuni í Klaksvík í kvøldarljósi."></a><figcaption>Christianskirkjan · Klaksvík</figcaption></figure></div><div><h2>Hvat fer stuðulin til?</h2><p>Eg savni inn til næsta partin av arbeiðinum. Eitt hús kann vera á rætta staðnum og kortini vera ringt at kenna aftur. Tað kann vera takið, trappan ella laðingin út móti vegnum, sum vantar.</p>
 <p>Stuðulin skal hjálpa mær at gera fleiri 3D-modell av húsum, bátum og øðrum, sum eyðkennir støðini. Til tað arbeiðið hoyra myndatøka, filmsupptøkur og fotogrammetri. Við fotogrammetri ber til at gera eitt 3D-modell burtur úr myndum av sama luti úr fleiri vinklum.</p>
 <p>Peningurin skal eisini brúkast til forrit og tøkniliga menning. Eitt av næstu málunum er at gera túrin við leið 450 meira nágreiniligan við steðgiplássum og staðarnøvnum. Tann, sum kennir leiðina, skal kunna hyggja út gjøgnum rútin og vita, hvar bussurin er.</p></div></div></section>
@@ -135,14 +144,23 @@ dialog button{padding:7px 17px;font-size:14px}
 <details><summary>Hvar kemur skeltið at standa?</summary><p>Vit býta nøvnini á skelti við í mesta lagi 20 nøvnum á hvørjum. Tú fært boð um staðið saman við myndini. Veruligir varðar og bátar verða ikki broyttir.</p></details>
 <details><summary>Nær fái eg afturlønina?</summary><p>Tá ið herferðin er komin á mál, senda vit takkarkvøður og seta okkum í samband við tey, sum skulu velja navn. Nøvnini verða sett inn so hvørt, sum tey eru góðkend og støðini klár. Vit boða frá, um arbeiðið dregur út.</p></details>
 <details><summary>Hvat hendir, um vit ikki røkka málinum?</summary><p>Røkka vit ikki 120.000 kr. innan freistina, verður stuðulin ikki fluttur. Røkka vit málinum, fer eitt gjald til Hópfígging og harumframt gjøld fyri kortflytingar.</p></details><p class="note"><a href="https://www.hopfigging.fo/page/show/how_it_works">Mannagongd og gjøld hjá Hópfígging.fo ↗</a></p></section>
-<section class="final"><div class="wrap intro"><h2>Ver við til at seta Føroyar á talgilda heimskortið.</h2><p>Stuðla við tí, sum hóskar tær. Og sig mær fegin, hvat stað tú hevði leitað eftir fyrst, og hvat eg skuldi fingið við, fyri at tú kendi teg aftur.</p><button type="button" data-film>Spæl filmin</button></div></section>
+<section class="final"><div class="wrap intro"><h2>Ver við til at seta Føroyar á talgilda heimskortið.</h2><p>Stuðla við tí, sum hóskar tær. Og sig mær fegin, hvat stað tú hevði leitað eftir fyrst, og hvat eg skuldi fingið við, fyri at tú kendi teg aftur.</p><div class="films"><button type="button" data-film="0" aria-haspopup="dialog" aria-label="Spæl Føroyar í 3D"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 1v18l16-9" fill="currentColor"/></svg>Føroyar í 3D <span>1:00</span></button><button type="button" data-film="1" aria-haspopup="dialog" aria-label="Spæl Úr Havn vestur í Vágar"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 1v18l16-9" fill="currentColor"/></svg>Úr Havn vestur í Vágar <span>1:00</span></button></div></div></section>
 </main>
 <footer><div class="wrap"><span>Next Stop: Faroe Islands &nbsp; / &nbsp; Framsýning undan byrjan</span><span>Kort og lendi · <a href="https://www.us.fo/">Umhvørvisstovan</a> · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a></span></div></footer>
-<dialog id="screen" aria-label="Vit byggja Føroyar í 3D"><form method="dialog"><span>Next Stop: Faroe Islands</span><button>Lat aftur ×</button></form><video controls playsinline preload="none" poster="/nextstop/myndir/framsida.jpg" src="/nextstop/filmur/Next-Stop-Faroe-Islands-fo.mp4"><track kind="captions" srclang="fo" label="Føroyskt"></video></dialog>
+<dialog id="screen" aria-label="Vit byggja Føroyar í 3D"><form method="dialog"><span>Next Stop: Faroe Islands</span><button>Lat aftur ×</button></form><video controls playsinline preload="none" poster="/nextstop/myndir/framsida.jpg" src="/nextstop/filmur/Next-Stop-Faroe-Islands-fo.mp4"><track kind="captions" srclang="fo" label="Føroyskt"></video><video hidden controls playsinline preload="none" src="/nextstop/filmur/Ur-Havn-vestur-i-Vagar.mp4"><track kind="captions" srclang="fo" label="Føroyskt" src="/nextstop/filmur/Ur-Havn-vestur-i-Vagar.fo.vtt"></video></dialog>
 <script>
 const film=document.querySelector('video'),pop=document.querySelector('dialog')
 film.querySelector('track').src=URL.createObjectURL(new Blob(["WEBVTT\n\n1\n00:00:00.000 --> 00:00:02.350\n[Tónleikur]\nÚr spælinum, sum enn er í menning.\n\n2\n00:00:02.370 --> 00:00:04.900\nVit byggja Føroyar í 3D\nNext Stop: Faroe Islands\n\n3\n00:00:05.070 --> 00:00:09.920\nEitt heilt land · 18 oyggjar\nHvagar hevði tú farið fyrst?\n\n4\n00:00:10.160 --> 00:00:17.370\nTinganes · Tórshavn\nEin túr millum reyðu húsini?\n\n5\n00:00:18.480 --> 00:00:24.970\nEysturoyartunnilin\nElla ein túr undir sjónum?\n\n6\n00:00:25.200 --> 00:00:27.900\n[Tónleikurin tekur dik á seg]\n\n7\n00:00:30.090 --> 00:00:34.920\nLeið 450 · Eysturoy\nFylg morgunbussinum út á Toftir.\n\n8\n00:00:35.140 --> 00:00:41.550\nFramtíðarmál · Bussar og ferjur\nVit vilja hava allar ferðaætlanir við.\n\n9\n00:00:42.200 --> 00:00:49.270\nChristianskirkjan · Klaksvík\nKennir tú teg aftur?\n\n10\n00:00:50.020 --> 00:00:54.960\nToftavatn · Eysturoy\nVer við til at seta Føroyar\ná talgilda heimskortið.\n\n11\n00:00:55.020 --> 00:00:57.490\nNext Stop: Faroe Islands\nMálið er 120.000 kr.\n\n12\n00:00:57.500 --> 00:00:59.980\nStuðla á hopfigging.fo\n[Tónleikurin fánar]"],{type:'text/vtt'}))
-for(const b of document.querySelectorAll('[data-film]'))b.onclick=()=>{pop.showModal();film.play().catch(()=>{})}
-pop.onclose=()=>film.pause()
+const players=pop.querySelectorAll('video')
+for(const b of document.querySelectorAll('[data-film]'))b.onclick=()=>{
+ const active=players[Number(b.dataset.film)]
+ for(const video of players)video.hidden=video!==active
+ const title=b.getAttribute('aria-label').slice(5)
+ pop.querySelector('form span').textContent=title
+ pop.setAttribute('aria-label',title)
+ pop.showModal()
+ active.play().catch(()=>{})
+}
+pop.onclose=()=>players.forEach(video=>video.pause())
 pop.onclick=e=>{if(e.target===pop)pop.close()}
 </script></body></html>
